@@ -1,4 +1,4 @@
-**ScriptBlockを受け取る側の関数をModule化すればそうなる。むしろそれしかない。**  
+**ScriptBlockを受け取る側の関数をModule化すればそうなる。**  
 ファイルを分けるほどではない場合は次のようにする。
 ```PowerShell
 Set-StrictMode -Version "Latest"
